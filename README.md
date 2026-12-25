@@ -12,6 +12,14 @@ An entry for the [make.fun bounty](https://make.fun/bounty/u-jefflie-santa-s-bac
 > Santa's backup reindeer is Kevin: he can't fly, but he
 > brought jumper cables, a headlamp, and a printed map.
 
+## Why Kevin
+
+The famous reindeer all have weather names and magic. A
+backup, by definition, is the one who shows up with jumper
+cables and a printed map when the magic fails, and nobody
+names that reindeer anything grander than Kevin. The joke
+is the gap between the job title and the man.
+
 ## Run it
 
     python3 main.py
